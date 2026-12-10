@@ -21,6 +21,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+		<PackageReference Include="Microsoft.DotNet.ILCompiler" Version="10.0.14" />
 		<PackageReference Include="Microsoft.Extensions.Hosting" Version="10.*" />
 		<!--
 		Not currently working with the common root element name
